@@ -130,7 +130,7 @@
       igBtn.rel = 'noopener';
       acts.appendChild(igBtn);
     }
-    var note = el('p', 'cart-note', 'الطلب يوصل للفرع بالخاص أو بالصق في واتساب، لأن الفرع ما نشر رقم طلبات عام. لا يوجد دفع في هذه المعاينة.');
+    var note = el('p', 'cart-note', 'أرسل الطلب بالخاص، أو انسخه والصقه في واتساب. الفرع ما نشر رقم طلبات عام، ولا يوجد دفع في هذه المعاينة.');
     acts.appendChild(note);
     panel.appendChild(acts);
 
