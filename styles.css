@@ -104,3 +104,8 @@ section[id]{scroll-margin-top:76px}
 .foot-mark{font-family:var(--display);font-size:19px;color:var(--paper)}
 .foot-note{font-size:12.5px}
 .foot-ig{margin-inline-start:auto;font-size:13px;color:var(--blue);border-bottom:1px solid rgba(156,192,210,.45);padding-bottom:1px}
+.frame-card{display:flex;align-items:center;justify-content:center;background:var(--paper-2)}
+.card-body{text-align:center;padding:clamp(18px,5vw,30px) 10px}
+.card-mark{font-family:var(--display);font-size:15px;letter-spacing:.3em;color:var(--gold)}
+.card-quote{font-family:var(--display);font-size:clamp(18px,4.6vw,22px);line-height:1.6;color:var(--ink);margin-top:16px}
+.card-cap{margin-top:14px;font-size:11.5px;color:var(--muted)}
