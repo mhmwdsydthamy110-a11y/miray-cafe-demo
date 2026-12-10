@@ -273,7 +273,7 @@
       q.appendChild(dec); q.appendChild(el('span', '', toAr(l.qty))); q.appendChild(inc);
       bottom.appendChild(q);
       bottom.appendChild(el('span', 'cl-unit', l.price == null ? 'السعر من الفرع' : money(l.price) + ' للحبة'));
-      bottom.appendChild(el('span', 'cl-sum', l.price == null ? '—' : money(l.price * l.qty)));
+      if (l.price != null) bottom.appendChild(el('span', 'cl-sum', money(l.price * l.qty)));
       row.appendChild(bottom);
       linesWrap.appendChild(row);
     });
